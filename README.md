@@ -2,7 +2,9 @@
 
 **Where are NYPD complaints concentrated, and what should leaders look at first?** This project ranks every NYC precinct using all 578,202 complaints reported in 2025 with a known borough, groups them into crime themes, forecasts the next month, and presents the results in an interactive map dashboard and a PowerPoint briefing.
 
-![Dashboard with Precinct 75 selected on the map](outputs/dashboard.png)
+**[Open the live dashboard](https://nyc-precinct-optimizer-84fmx9ur4yowycz7lv75nk.streamlit.app/)** (it may take a minute to wake up)
+
+[![Dashboard with Precinct 75 selected on the map](outputs/dashboard.png)](https://nyc-precinct-optimizer-84fmx9ur4yowycz7lv75nk.streamlit.app/)
 
 ![Precinct ranking and felony rates](outputs/phase2_precinct_metrics.png)
 
@@ -47,7 +49,7 @@ I rebuilt the project with every complaint from the same full year. Staten Islan
 
 ## Open the dashboard
 
-The dashboard uses small summary files that are included here, so it runs without the full dataset.
+Use the [live version](https://nyc-precinct-optimizer-84fmx9ur4yowycz7lv75nk.streamlit.app/), or run it on your own computer. It uses small summary files that are included here, so it runs without the full dataset.
 
 ```bash
 pip install -r dashboard/requirements.txt
